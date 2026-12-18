@@ -1,0 +1,37 @@
+# Virtual environment
+.venv/
+venv/
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Generated data and models
+data/raw/
+data/processed/
+data/financial_reports/
+models/
+
+# Generated reports
+reports/
+/*.pdf
+
+# Local dependency snapshot
+requirements_full.txt
+
+# VS Code configuration
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
